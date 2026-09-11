@@ -1,0 +1,6 @@
+{
+  "name": "Celestial Oracle",
+  "description": "Persian-first AI-Powered Astrology, Tarot, Numerology & Spiritual Reflection Platform with comprehensive reading engines, CMS, and monetization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
